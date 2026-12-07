@@ -63,7 +63,7 @@ class MystCLIUsage(CLIUsage):
 
     def get_artifact_collection_member(self, name, variable, key):
         # HACK: identify implicit construction and ignore it
-        if hasattr(variable, '_rachis_cli_ref'):
+        if hasattr(variable, '_members'):
             return variable._members[key]
 
         return super().get_artifact_collection_member(name, variable, key)
