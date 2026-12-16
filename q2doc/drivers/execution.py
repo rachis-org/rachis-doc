@@ -84,7 +84,7 @@ class MystExecUsage(Usage):
         ]
         if filename.endswith('qza') or filename.endswith('qzv'):
             quoted_url = urllib.parse.quote_plus(dl_url)
-            view_url = 'https://view.qiime2.org?src=%s' % (quoted_url,)
+            view_url = 'https://view.rachis.org?src=%s' % (quoted_url,)
             ast.extend([md.text_ast(' | '), md.link_ast('view', view_url)])
 
         return ast

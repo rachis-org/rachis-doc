@@ -11,7 +11,7 @@ def _get_base_command():
 
 def _build_url(data_dir, fn):
     # The URL must be absolute: readers copy it into the wget, Python and R
-    # examples, and view.qiime2.org fetches it. On Read the Docs,
+    # examples, and view.rachis.org fetches it. On Read the Docs,
     # READTHEDOCS_CANONICAL_URL is the absolute address of the version being
     # built (Read the Docs calls it the version's "canonical base URL"): the
     # project's domain plus /<language>/<version>/, e.g.
